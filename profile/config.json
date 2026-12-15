@@ -1,0 +1,133 @@
+{
+  "username": "Dhanushach126",
+  "headerName": "DHANUSH",
+  "role": "Software Engineer",
+  "location": "Udupi, Karnataka, India",
+  "avatar": "profile/avatar.jpeg",
+  "avatarCrop": {
+    "left": 0.14,
+    "top": 0.03,
+    "right": 0.86,
+    "bottom": 0.66,
+    "removeBackground": true,
+    "bgTolerance": 26
+  },
+  "about": [
+    {
+      "message": "building offline-first apps & AI developer tools",
+      "date": "today"
+    },
+    {
+      "message": "refining Vela Player for Android and Windows 11",
+      "date": "this week"
+    },
+    {
+      "message": "shipping AlgoMentor, an AI-powered DSA tutor",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "built Biohub 3D cell tracking pipeline in Python",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "init: Software Engineer in Udupi, Karnataka, India",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "Dart",
+    "Flutter",
+    "Expo",
+    "Tailwind CSS",
+    "Prisma",
+    "C#",
+    ".NET",
+    "Java",
+    "Vite",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "vela-player",
+      "url": "https://github.com/Dhanushach126/vela-player",
+      "description": "Offline-first cross-platform video and music player with full subtitle support for Android and Windows.",
+      "language": "Dart",
+      "tags": ["Flutter", "Android", "Windows"]
+    },
+    {
+      "name": "AlgoMentor",
+      "url": "https://github.com/Dhanushach126/AlgoMentor",
+      "description": "AI-powered DSA tutor breaking problems into interactive dry runs and clean multi-language templates.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "TypeScript", "AI"]
+    },
+    {
+      "name": "ToolBox",
+      "url": "https://github.com/Dhanushach126/ToolBox",
+      "description": "Secure personal mobile workspace and encrypted document vault built with React Native and Expo.",
+      "language": "TypeScript",
+      "tags": ["React Native", "Expo", "Security"]
+    },
+    {
+      "name": "Biohub-Cell-Tracking",
+      "url": "https://github.com/Dhanushach126/Biohub-Cell-Tracking",
+      "description": "3D cell detection, motion-aware tracking, and division pipeline for timelapse microscopy volumes.",
+      "language": "Python",
+      "tags": ["Python", "3D Vision", "Zarr"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "handle": "@Dhanushach126",
+      "url": "https://github.com/Dhanushach126"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "Dhanush Acharya",
+      "url": "https://www.linkedin.com/in/dhanush-acharya-977543326/"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "handle": "dhanushach126.github.io",
+      "url": "https://dhanushach126.github.io"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "handle": "dhanusha621@gmail.com",
+      "url": "mailto:dhanusha621@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "tile": "#F5E9E1",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "textSecondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#FAD8D3", "#F7C6BF", "#F2A198", "#F08A80", "#E1141A", "#BD1015", "#9A0B10"],
+      "languages": ["#E1141A", "#9A0B10", "#F08A80", "#C85A32", "#7A5E5A"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "tile": "#1C0F10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "textSecondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#3F0B0E", "#5A0D12", "#7B1015", "#9A1218", "#CE1419", "#E1141A", "#FF5A5E"],
+      "languages": ["#FF5A5E", "#E1141A", "#9A1218", "#E07A5F", "#A98F8B"]
+    }
+  }
+}
