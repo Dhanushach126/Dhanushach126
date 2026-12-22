@@ -422,6 +422,7 @@
     <rect class="c-sq" style="animation-delay:1.092s" x="856" y="200" width="13" height="13" rx="2.5" fill="#24100F"/>
     <rect class="c-sq" style="animation-delay:1.040s" x="872" y="104" width="13" height="13" rx="2.5" fill="#24100F"/>
     <rect class="c-sq" style="animation-delay:1.052s" x="872" y="120" width="13" height="13" rx="2.5" fill="#24100F"/>
+    <rect class="c-sq" style="animation-delay:1.064s" x="872" y="136" width="13" height="13" rx="2.5" fill="#24100F"/>
     <rect class="s-ring" style="animation-delay:1.350s" x="231.5" y="119.5" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3"/>
   </g>
   <text x="726" y="232" font-size="11" fill="#A98F8B">Less</text>
@@ -433,7 +434,7 @@
     <rect x="924" y="78" width="320" height="62" rx="10" fill="#1C0F10" stroke="#2E1A1C" stroke-width="1"/>
     <text x="940" y="102" font-size="12" font-weight="400" fill="#A98F8B">Total contributions</text>
     <text x="940" y="126" font-size="20" font-weight="700" fill="#FBF3EC">34</text>
-    <text x="1230" y="125" font-size="11.5" font-weight="400" text-anchor="end" fill="#A98F8B">Dec 21, 2025 – Dec 21, 2026</text>
+    <text x="1230" y="125" font-size="11.5" font-weight="400" text-anchor="end" fill="#A98F8B">Dec 21, 2025 – Dec 22, 2026</text>
   </g>
 
   <g class="s-stat" style="animation-delay:0.36s">
